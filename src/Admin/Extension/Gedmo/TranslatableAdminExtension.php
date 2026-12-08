@@ -13,12 +13,12 @@ declare(strict_types=1);
 
 namespace Sonata\TranslationBundle\Admin\Extension\Gedmo;
 
-use Doctrine\Common\Util\ClassUtils;
 use Doctrine\Persistence\ManagerRegistry;
 use Doctrine\Persistence\ObjectManager;
 use Gedmo\Translatable\Translatable;
 use Gedmo\Translatable\TranslatableListener;
 use Sonata\AdminBundle\Admin\AdminInterface;
+use Sonata\AdminBundle\BCLayer\BCHelper;
 use Sonata\AdminBundle\Datagrid\ProxyQueryInterface;
 use Sonata\TranslationBundle\Admin\Extension\AbstractTranslatableAdminExtension;
 use Sonata\TranslationBundle\Checker\TranslatableChecker;
@@ -72,7 +72,7 @@ final class TranslatableAdminExtension extends AbstractTranslatableAdminExtensio
         $this->translatableListener->setTranslatableLocale($translatableLocale);
         $this->translatableListener->setTranslationFallback(false);
 
-        $objectClassName = ClassUtils::getClass($object);
+        $objectClassName = BCHelper::getClass($object);
 
         $objectManager = $this->managerRegistry->getManagerForClass($objectClassName);
 
