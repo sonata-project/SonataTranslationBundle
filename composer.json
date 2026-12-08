@@ -21,7 +21,7 @@
     "homepage": "https://docs.sonata-project.org/projects/SonataTranslationBundle",
     "require": {
         "php": "^8.2",
-        "sonata-project/admin-bundle": "^4.39",
+        "sonata-project/admin-bundle": "^4.44",
         "sonata-project/block-bundle": "^5.0",
         "symfony/config": "^6.4 || ^7.3 || ^8.0",
         "symfony/dependency-injection": "^6.4 || ^7.3 || ^8.0",
